@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/coralisland/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/coralislandvoice-site/#post-what-we-know-ru",
+   "title": "Что известно о Coral Island",
+   "language": "ru",
+   "content_html": "<p>Больше семидесяти островитян говорят только субтитрами. В начале реплики звучит короткое междометие, и на этом всё. Голосовых модов пока нет ни на одном языке. Текст в игре переведён на девять официальных языков, среди них английский, немецкий, испанский, французский, португальский, индонезийский, японский, корейский и китайский. Официального русского среди них нет, так что русская версия начнётся с перевода. Игра одиночная, с кооперативом и без античита. Технически она сложнее соседа по жанру фермы. Она работает на Unreal Engine 4, и чтобы включить чужой звук в диалоги, нужен более глубокий хук, чем в Stardew Valley. Ниша полностью свободна, а у уютных игр большая и тёплая аудитория. Поэтому остров стоит во второй волне проектов.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:coralisland",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/coralisland/page-opened/ru",
    "url": "https://famousmonsterr.github.io/coralislandvoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:coralisland",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/coralisland/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/coralislandvoice-site/#post-what-we-know-en",
+   "title": "What we know about Coral Island",
+   "language": "en",
+   "content_html": "<p>More than seventy islanders talk only in subtitles. A short interjection sounds at the start of a line, and that is all. There are no voice mods in any language yet. The text is translated into nine official languages, among them English, German, Spanish, French, Portuguese, Indonesian, Japanese, Korean and Chinese. There is no official Russian, so the Russian version would start with a translation. It is a single-player game, with co-op and no anti-cheat. Technically it is harder than its farming neighbour. The game runs on Unreal Engine 4, and playing outside audio in its dialogues takes a deeper hook than in Stardew Valley. The niche is completely free, and cozy games have a large and warm audience. That is why the island stands in the second wave of projects.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:coralisland",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"

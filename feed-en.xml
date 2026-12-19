@@ -6,11 +6,25 @@
 <atom:link href="https://famousmonsterr.github.io/coralislandvoice-site/feed-en.xml" rel="self" type="application/rss+xml"/>
 <description>Coral Island has more than seventy neighbours, and all of them talk only in text. This project plans voices for them, starting in Russian.</description>
 <language>en</language>
-<lastBuildDate>Sat, 19 Dec 2026 12:58:35 +0000</lastBuildDate>
+<lastBuildDate>Sat, 19 Dec 2026 13:07:18 +0000</lastBuildDate>
 <generator>FamousMonsterr site builder</generator>
 <category>game:coralisland</category>
 <category>ai-generated</category>
 <category>fan-mod</category>
+<item>
+<title>What we know about Coral Island</title>
+<link>https://famousmonsterr.github.io/coralislandvoice-site/#post-what-we-know-en</link>
+<guid isPermaLink="false">https://famousmonsterr.github.io/coralisland/what-we-know/en</guid>
+<pubDate>Sat, 19 Dec 2026 12:00:00 +0000</pubDate>
+<dc:language>en</dc:language>
+<category>game:coralisland</category>
+<category>lang:en</category>
+<category>type:status</category>
+<category>ai-generated</category>
+<category>fan-mod</category>
+<description>More than seventy islanders talk only in subtitles. A short interjection sounds at the start of a line, and that is all. There are no voice mods in any language yet. The text is translated into nine official languages, among them English, German, Spanish, French, Portuguese, Indonesian, Japanese, Korean and Chinese. There is no official Russian, so the Russian version would start with a translation. It is a single-player game, with co-op and no anti-cheat. Technically it is harder than its farming neighbour. The game runs on Unreal Engine 4, and playing outside audio in its dialogues takes a deeper hook than in Stardew Valley. The niche is completely free, and cozy games have a large and warm audience. That is why the island stands in the second wave of projects.</description>
+<content:encoded><![CDATA[<p>More than seventy islanders talk only in subtitles. A short interjection sounds at the start of a line, and that is all. There are no voice mods in any language yet. The text is translated into nine official languages, among them English, German, Spanish, French, Portuguese, Indonesian, Japanese, Korean and Chinese. There is no official Russian, so the Russian version would start with a translation. It is a single-player game, with co-op and no anti-cheat. Technically it is harder than its farming neighbour. The game runs on Unreal Engine 4, and playing outside audio in its dialogues takes a deeper hook than in Stardew Valley. The niche is completely free, and cozy games have a large and warm audience. That is why the island stands in the second wave of projects.</p>]]></content:encoded>
+</item>
 <item>
 <title>Project page opened</title>
 <link>https://famousmonsterr.github.io/coralislandvoice-site/#post-page-opened-en</link>
