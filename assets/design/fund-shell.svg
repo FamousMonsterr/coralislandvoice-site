@@ -1,0 +1,80 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Поддержка»: белёные доски причала у бирюзовой воды, кнехт с канатом, открытый конверт с коралловой печатью, морская звезда и ракушки. -->
+  <g stroke="#163036" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#fbf3de" stroke="none"/>
+
+    <!-- бирюзовая вода за краем причала -->
+    <rect x="0" y="0" width="800" height="224" fill="#5fc9c0" stroke="none"/>
+    <rect x="0" y="0" width="800" height="96" fill="#e3f6f4" stroke="none"/>
+    <path d="M0 96h800" stroke="#6abab2" stroke-width="2.5"/>
+    <path d="M0 144q100-12 200 0t200 0 200 0 200 0v80H0z" fill="#3bb0a8" stroke="none" opacity="0.45"/>
+    <path d="M74 134h92M496 158h118M658 122h80" fill="none" stroke="#e3f6f4" stroke-width="4.5"/>
+    <circle cx="662" cy="52" r="24" fill="#e9c47a" stroke="none" opacity="0.6"/>
+
+    <!-- настил из белёных досок причала -->
+    <rect x="0" y="218" width="800" height="282" fill="#f2ead9" stroke="none"/>
+    <path d="M0 218h800" stroke="#163036" stroke-width="4"/>
+    <g stroke="#b8a88d" stroke-width="2.2">
+      <line x1="0" y1="276" x2="800" y2="276"/>
+      <line x1="0" y1="336" x2="800" y2="336"/>
+      <line x1="0" y1="398" x2="800" y2="398"/>
+      <line x1="0" y1="458" x2="800" y2="458"/>
+      <line x1="150" y1="218" x2="150" y2="276"/>
+      <line x1="610" y1="276" x2="610" y2="336"/>
+      <line x1="250" y1="336" x2="250" y2="398"/>
+      <line x1="540" y1="398" x2="540" y2="458"/>
+    </g>
+
+    <!-- мягкие тени на досках -->
+    <ellipse cx="164" cy="360" rx="90" ry="20" fill="#d9cbb0" stroke="none" opacity="0.72"/>
+    <ellipse cx="448" cy="396" rx="146" ry="22" fill="#d9cbb0" stroke="none" opacity="0.72"/>
+
+    <!-- деревянный кнехт и швартовый канат -->
+    <rect x="116" y="168" width="92" height="190" rx="14" fill="#c7a576"/>
+    <ellipse cx="162" cy="170" rx="46" ry="18" fill="#e6d2b0"/>
+    <path d="M104 282c26 24 88 26 116-2" fill="none" stroke="#d4ad63" stroke-width="18"/>
+    <path d="M104 282c26 24 88 26 116-2" fill="none" stroke="#163036" stroke-width="3"/>
+    <path d="M104 306c26 24 88 26 116-2" fill="none" stroke="#e9c47a" stroke-width="18"/>
+    <path d="M104 306c26 24 88 26 116-2" fill="none" stroke="#163036" stroke-width="3"/>
+    <path d="M214 318c44 10 48 64 12 86-38 22-86 12-104-12" fill="none" stroke="#d4ad63" stroke-width="14"/>
+    <path d="M214 318c44 10 48 64 12 86-38 22-86 12-104-12" fill="none" stroke="#163036" stroke-width="2.8"/>
+
+    <!-- открытое письмо-конверт с коралловой печатью -->
+    <g transform="translate(450, 316) rotate(-5)">
+      <rect x="-126" y="-82" width="252" height="164" rx="10" fill="#fffdf8"/>
+      <polygon points="-118,-76 0,-138 118,-76" fill="#f7f4ea"/>
+      <rect x="-94" y="-110" width="188" height="106" rx="6" fill="#e3f6f4" stroke="#6abab2" stroke-width="2.5"/>
+      <path d="M-68-82h136M-68-60h98M-68-38h114" stroke="#0d7a72" stroke-width="4.5" opacity="0.6"/>
+      <polygon points="-126,-82 0,14 126,-82 126,82 -126,82" fill="#fffdf8"/>
+      <path d="M-126 82L-24 4M126 82L24 4" stroke="#cfe0dc" stroke-width="3"/>
+      <circle cx="0" cy="14" r="24" fill="#e57a64"/>
+      <path d="M-9 18c2-12 16-14 18-2-6 8-14 8-18 2z" fill="#fdebe6" stroke="none"/>
+      <circle cx="0" cy="14" r="24" fill="none" stroke="#163036" stroke-width="3"/>
+    </g>
+
+    <!-- морская звезда -->
+    <g transform="translate(668, 366) rotate(14)">
+      <path d="M0-54l15 34 37 4-28 24 9 36-33-19-33 19 9-36-28-24 37-4z" fill="#e57a64"/>
+      <g fill="#fdebe6" stroke="none">
+        <circle cx="0" cy="-26" r="4"/>
+        <circle cx="22" cy="-6" r="3.5"/>
+        <circle cx="-22" cy="-6" r="3.5"/>
+        <circle cx="14" cy="20" r="3.5"/>
+        <circle cx="-14" cy="20" r="3.5"/>
+        <circle cx="0" cy="0" r="5"/>
+      </g>
+    </g>
+
+    <!-- ракушки-гребешки -->
+    <g transform="translate(610, 266) rotate(-18)">
+      <path d="M-32 16c-6-26 12-46 32-46s38 20 32 46l-18 14h-28z" fill="#fdebe6"/>
+      <path d="M0-28v54M-14-20l8 46M14-20l-8 46" stroke="#e29b8c" stroke-width="2.5"/>
+      <path d="M-32 16c-6-26 12-46 32-46s38 20 32 46l-18 14h-28z" fill="none" stroke="#163036" stroke-width="3"/>
+    </g>
+    <g transform="translate(302, 422) rotate(22) scale(0.76)">
+      <path d="M-32 16c-6-26 12-46 32-46s38 20 32 46l-18 14h-28z" fill="#e3f6f4"/>
+      <path d="M0-28v54M-14-20l8 46M14-20l-8 46" stroke="#6abab2" stroke-width="2.5"/>
+      <path d="M-32 16c-6-26 12-46 32-46s38 20 32 46l-18 14h-28z" fill="none" stroke="#163036" stroke-width="3"/>
+    </g>
+  </g>
+</svg>

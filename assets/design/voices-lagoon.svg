@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Голоса»: бирюзовая лагуна, песчаный берег, пальмы и четыре светлых речевых облачка со звуком, ростком, кораллом и строками перевода. -->
+  <g stroke="#163036" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#e3f6f4" stroke="none"/>
+
+    <!-- небо и солнце -->
+    <circle cx="678" cy="86" r="44" fill="#fbf3de" stroke="none" opacity="0.9"/>
+    <path d="M0 322h800v178H0z" fill="#5fc9c0" stroke="none"/>
+    <path d="M0 322h800" stroke="#0d7a72" stroke-width="3"/>
+
+    <!-- песчаный берег и пальмы по краям -->
+    <path d="M0 322c74-30 166-26 232 18 42 28 38 66-2 92H0z" fill="#fbf3de"/>
+    <path d="M0 322c74-30 166-26 232 18" fill="none" stroke="#d4ad63" stroke-width="3.5"/>
+    <path d="M800 330c-78-24-156-12-206 28-36 28-22 68 20 88h186z" fill="#fbf3de"/>
+    <path d="M800 330c-78-24-156-12-206 28" fill="none" stroke="#d4ad63" stroke-width="3.5"/>
+
+    <!-- маленькая пальма слева -->
+    <path d="M78 334c-8-46-6-86 12-118" fill="none" stroke="#8f6d4c" stroke-width="11"/>
+    <path d="M90 216c-32-12-62-2-76 22 24-4 50-6 76-14z" fill="#7bc496" stroke-width="2.6"/>
+    <path d="M90 216c26-18 58-12 74 14-24-2-48-2-74-8z" fill="#5da679" stroke-width="2.6"/>
+
+    <!-- маленькая пальма справа -->
+    <path d="M722 340c8-40 4-76-10-104" fill="none" stroke="#8f6d4c" stroke-width="10"/>
+    <path d="M712 236c-28-14-56-4-68 20 22-4 46-6 68-12z" fill="#7bc496" stroke-width="2.6"/>
+    <path d="M712 236c24-14 52-8 66 16-22-2-44-4-66-10z" fill="#5da679" stroke-width="2.6"/>
+
+    <!-- подводный риф внизу -->
+    <path d="M0 420q100-14 200 0t200 0 200 0 200 0v80H0z" fill="#0d7a72" stroke="none" opacity="0.32"/>
+    <path d="M290 500v-42c0-14-14-20-18-32M290 472c10-12 20-18 22-30" fill="none" stroke="#e57a64" stroke-width="10"/>
+    <path d="M498 500v-36c0-12-12-18-14-28M498 478c10-10 18-14 22-24" fill="none" stroke="#e9c47a" stroke-width="9"/>
+    <path d="M398 500v-28c0-10-10-14-12-22M398 482c8-8 14-12 18-20" fill="none" stroke="#e29b8c" stroke-width="8"/>
+    <path d="M126 456h72M604 452h84M342 368h98" fill="none" stroke="#e3f6f4" stroke-width="4" opacity="0.8"/>
+
+    <!-- 1. звуковые полосы лагуны -->
+    <g transform="translate(88, 66)">
+      <path d="M26 0h116a26 26 0 0 1 26 26v48a26 26 0 0 1-26 26H68l-28 24 6-24H26A26 26 0 0 1 0 74V26A26 26 0 0 1 26 0z" fill="#fffdf8" stroke="#6abab2" stroke-width="4"/>
+      <path d="M42 40v20M62 28v44M82 36v28M102 22v56M122 34v32M142 42v16" stroke="#0d7a72" stroke-width="6.5"/>
+    </g>
+
+    <!-- 2. росток прибрежной фермы -->
+    <g transform="translate(314, 34)">
+      <path d="M26 0h120a26 26 0 0 1 26 26v52a26 26 0 0 1-26 26H98l-22 26 2-26H26A26 26 0 0 1 0 78V26A26 26 0 0 1 26 0z" fill="#fffdf8" stroke="#76b58e" stroke-width="4"/>
+      <path d="M86 80V44" stroke="#2d6e4e" stroke-width="5"/>
+      <path d="M86 58c0-20 14-30 34-30 0 20-14 30-34 30z" fill="#7bc496" stroke="#2d6e4e" stroke-width="3"/>
+      <path d="M86 68c0-16-12-24-30-24 0 16 12 24 30 24z" fill="#7bc496" stroke="#2d6e4e" stroke-width="3"/>
+    </g>
+
+    <!-- 3. ветвистый коралл -->
+    <g transform="translate(534, 118)">
+      <path d="M26 0h116a26 26 0 0 1 26 26v48a26 26 0 0 1-26 26h-20l14 24-36-24H26A26 26 0 0 1 0 74V26A26 26 0 0 1 26 0z" fill="#fffdf8" stroke="#e29b8c" stroke-width="4"/>
+      <path d="M84 82V42M84 62l-24-18M84 56l24-16M60 44v-14M108 40v-14" fill="none" stroke="#e57a64" stroke-width="6.5"/>
+    </g>
+
+    <!-- 4. строки перевода -->
+    <g transform="translate(268, 198)">
+      <path d="M26 0h158a26 26 0 0 1 26 26v48a26 26 0 0 1-26 26H92l-24 24 4-24H26A26 26 0 0 1 0 74V26A26 26 0 0 1 26 0z" fill="#fffdf8" stroke="#d4ad63" stroke-width="4"/>
+      <path d="M34 32h142M34 52h104M34 72h124" stroke="#8f6d4c" stroke-width="5.5"/>
+      <circle cx="170" cy="52" r="5" fill="#e57a64" stroke="none"/>
+    </g>
+  </g>
+</svg>

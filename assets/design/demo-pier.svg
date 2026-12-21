@@ -1,0 +1,85 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Демо»: светлая бирюзовая бухта, деревянный пирс на сваях, витая раковина со звуковыми дугами, пальма и кораллы под водой. -->
+  <g stroke="#163036" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#e3f6f4" stroke="none"/>
+    <circle cx="164" cy="108" r="52" fill="#fbf3de" stroke="none" opacity="0.9"/>
+    <circle cx="164" cy="108" r="32" fill="#e9c47a" stroke="none" opacity="0.45"/>
+
+    <!-- мягкие облака и дальний остров -->
+    <path d="M236 126c-22 0-24-28-2-30 4-24 38-30 52-12 10-22 50-22 56 6 22-6 40 12 32 36z" fill="#fffdf8" stroke="#6abab2" stroke-width="2.5"/>
+    <path d="M556 96c-18 0-20-22-2-24 4-18 30-22 42-8 8-18 40-18 46 4 18-4 32 10 26 28z" fill="#fffdf8" stroke="#6abab2" stroke-width="2.5"/>
+    <path d="M0 286c90-46 196-54 294-12 68-22 142-22 204 12H0z" fill="#bce6df" stroke="none"/>
+    <path d="M0 286c90-46 196-54 294-12" fill="none" stroke="#6abab2" stroke-width="2.5"/>
+
+    <!-- прозрачная вода бухты -->
+    <rect x="0" y="286" width="800" height="214" fill="#5fc9c0" stroke="none"/>
+    <path d="M0 286h800" stroke="#0d7a72" stroke-width="3"/>
+    <path d="M0 326q100-12 200 0t200 0 200 0 200 0v174H0z" fill="#3bb0a8" stroke="none" opacity="0.55"/>
+    <path d="M0 392q80-14 160 0t160 0 160 0 160 0 160 0v108H0z" fill="#0d7a72" stroke="none" opacity="0.28"/>
+
+    <!-- подводные кораллы у свай -->
+    <g opacity="0.92">
+      <path d="M370 500v-46c0-14-16-22-20-34M370 468c8-16 20-20 24-36M370 478c-10-10-22-12-30-6" fill="none" stroke="#e57a64" stroke-width="11"/>
+      <path d="M370 500v-46c0-14-16-22-20-34M370 468c8-16 20-20 24-36M370 478c-10-10-22-12-30-6" fill="none" stroke="#163036" stroke-width="2"/>
+      <path d="M622 500v-40c0-14-14-20-16-32M622 472c10-12 18-18 22-30" fill="none" stroke="#e9c47a" stroke-width="10"/>
+      <path d="M238 500v-32c0-12-12-16-14-28M238 480c8-10 18-14 22-24" fill="none" stroke="#e29b8c" stroke-width="9"/>
+      <ellipse cx="144" cy="468" rx="44" ry="18" fill="#76b58e" stroke="#163036" stroke-width="2.5"/>
+      <ellipse cx="520" cy="476" rx="52" ry="16" fill="#0d7a72" stroke="none" opacity="0.45"/>
+    </g>
+
+    <!-- блики воды -->
+    <g fill="none" stroke="#e3f6f4" stroke-width="4" opacity="0.85">
+      <path d="M64 316h86M228 342h58M112 372h96M468 418h74M680 412h68"/>
+    </g>
+
+    <!-- деревянный пирс справа -->
+    <rect x="448" y="302" width="24" height="118" rx="4" fill="#8f6d4c"/>
+    <rect x="572" y="302" width="24" height="132" rx="4" fill="#8f6d4c"/>
+    <rect x="704" y="302" width="24" height="142" rx="4" fill="#8f6d4c"/>
+    <ellipse cx="460" cy="420" rx="34" ry="7" fill="none" stroke="#e3f6f4" stroke-width="3.5"/>
+    <ellipse cx="584" cy="434" rx="38" ry="8" fill="none" stroke="#e3f6f4" stroke-width="3.5"/>
+    <ellipse cx="716" cy="444" rx="36" ry="8" fill="none" stroke="#e3f6f4" stroke-width="3.5"/>
+
+    <!-- настил и перила -->
+    <polygon points="396,294 800,294 800,322 396,322" fill="#d8be96"/>
+    <path d="M396 312h404" stroke="#9e7a53" stroke-width="2.5"/>
+    <line x1="470" y1="294" x2="480" y2="312" stroke="#9e7a53" stroke-width="2"/>
+    <line x1="530" y1="294" x2="540" y2="312" stroke="#9e7a53" stroke-width="2"/>
+    <line x1="590" y1="294" x2="600" y2="312" stroke="#9e7a53" stroke-width="2"/>
+    <line x1="650" y1="294" x2="660" y2="312" stroke="#9e7a53" stroke-width="2"/>
+    <line x1="710" y1="294" x2="720" y2="312" stroke="#9e7a53" stroke-width="2"/>
+
+    <rect x="442" y="218" width="22" height="80" rx="4" fill="#b49065"/>
+    <rect x="570" y="218" width="22" height="80" rx="4" fill="#b49065"/>
+    <rect x="702" y="218" width="22" height="80" rx="4" fill="#b49065"/>
+    <rect x="434" y="234" width="366" height="16" rx="4" fill="#e6d2b0"/>
+    <path d="M464 274q54 18 106 0q66 20 132 0" fill="none" stroke="#c7a576" stroke-width="6"/>
+
+    <!-- витая морская раковина на перилах -->
+    <g transform="translate(490, 212) rotate(-8)">
+      <path d="M-36 10c0-26 24-44 50-38 22 5 38 20 44 30-16 14-44 24-68 18-16-4-26-4-26-10z" fill="#fdebe6"/>
+      <path d="M-12-22c14 10 22 26 20 42M8-22c12 10 20 22 22 36M-28-4c12-4 24 0 32 10" fill="none" stroke="#e57a64" stroke-width="3"/>
+      <path d="M-36 10c0-26 24-44 50-38 22 5 38 20 44 30-16 14-44 24-68 18-16-4-26-4-26-10z" fill="none" stroke="#163036" stroke-width="3.2"/>
+    </g>
+
+    <!-- звуковые дуги от раковины над водой -->
+    <g fill="none" stroke-width="5">
+      <path d="M424 196a38 38 0 0 0 0 46" stroke="#0d7a72"/>
+      <path d="M394 176a68 68 0 0 0 0 86" stroke="#e57a64"/>
+      <path d="M362 154a98 98 0 0 0 0 128" stroke="#0d7a72" opacity="0.65"/>
+    </g>
+
+    <!-- листья пальмы слева -->
+    <g>
+      <path d="M-12 20c92-8 164 18 214 66-70-2-136-18-194-44z" fill="#7bc496"/>
+      <path d="M-14 68c74 4 134 32 174 82-58-12-116-30-174-58z" fill="#5da679"/>
+      <path d="M-10 12c56-34 128-36 184-10-58 10-120 18-184 22z" fill="#9cd4ae"/>
+      <path d="M-12 40c70 4 134 18 190 42" fill="none" stroke="#163036" stroke-width="2.6"/>
+      <path d="M-14 78c62 10 116 32 158 64" fill="none" stroke="#163036" stroke-width="2.6"/>
+    </g>
+
+    <!-- песчаный берег в левом нижнем углу -->
+    <path d="M0 368c48-2 86 12 114 42 28 30 34 62 32 90H0z" fill="#fbf3de"/>
+    <path d="M0 368c48-2 86 12 114 42 28 30 34 62 32 90" fill="none" stroke="#d4ad63" stroke-width="4"/>
+  </g>
+</svg>

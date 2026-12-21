@@ -37,6 +37,30 @@ Status: Wave 2. I don't promise release dates. News appears here and in the feed
 
 ## Common questions
 
+### Is the voice-over free?
+
+Yes. Finished packs come out free for everyone. The studio's fundraiser is open on Boosty with a dedicated goal for this project, and a subscription is support only, with no closed builds or early access.
+
+### Is this an official voice-over?
+
+No. This is an unofficial fan project made by one person together with an AI agent, not connected with the makers or publishers of the game.
+
+### Are real actors' voices used or cloned?
+
+No. Every voice is synthesized from a written description of the character. No real actor's voice is used or cloned.
+
+### Why does Russian come with a translation?
+
+Coral Island ships in nine official text languages, and Russian is not among them. The Russian voice pack is planned together with a Russian translation.
+
+### When will it be released?
+
+I do not promise release dates. News appears on this page and in the RSS and JSON feeds as soon as work reaches the next milestone.
+
+### Does the mod contain game files?
+
+No. The studio's mods contain no game files and install on top of your own copy of the game on PC.
+
 ### Does Coral Island have voice acting?
 
 No. More than seventy neighbours talk only in text. The game has 9 official languages, Russian is not among them, and no voice-over mod exists in any language.
@@ -44,30 +68,6 @@ No. More than seventy neighbours talk only in text. The game has 9 official lang
 ### Is there a Russian voice-over mod for Coral Island?
 
 Not yet. FamousMonsterr plans a Russian voice pack together with a Russian translation, since the game has no Russian text. The other languages follow in parallel. Nothing is recorded or released yet.
-
-### Is the voice-over free?
-
-Yes. Episodes come out free for everyone. A subscription on Boosty is support only, with no closed materials and no early access.
-
-### Are real actors' voices used?
-
-No. Every voice is synthesized from a written description of a character. No actor's voice is used or cloned.
-
-### Is this an official voice-over?
-
-No. It is an unofficial fan project, not connected with the makers or the publisher of the game. The mod adds itself to your own copy of the game and contains no game files.
-
-### When will it be released?
-
-There is no date yet. Episodes come out when they are ready. News appears on this page and in the RSS feed.
-
-### How can I support it?
-
-With a small donation on Boosty; the fundraiser is already open. The money pays for new languages and the next games. A link to this page, sent to someone who plays, helps too.
-
-### How do I follow the project?
-
-Subscribe to the RSS feed. Every post carries tags for the game, the language and the type of post, so a reader can show one game or one language only.
 
 ## Pages
 
